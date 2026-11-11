@@ -150,6 +150,11 @@
       "source_url": "https://twistedwonderland.wiki.gg/wiki/Idia_Birthday_Campaign/Furniture",
       "wiki_id": "5161035"
     },
+    "くつろぎマイルーム（ケイト）": {
+      "english": "Cozy Loungewear (Cater)",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Cater_Birthday_Campaign/Furniture",
+      "wiki_id": "5114035"
+    },
     "くつろぎマイルーム（ジェイド）": {
       "english": "Cozy Loungewear (Jade)",
       "source_url": "https://twistedwonderland.wiki.gg/wiki/Jade_%26_Floyd_Birthday_Campaign/Furniture",
@@ -972,7 +977,7 @@
     },
     "エースのスポーツバッグ（クラブ）": {
       "english": "Ace's Sports Bag (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000090"
     },
     "エースのツム": {
@@ -982,12 +987,12 @@
     },
     "エースのバスケットゴール（クラブ）": {
       "english": "Ace's Basketball Hoop (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000088"
     },
     "エースのフレーム（クラブ）": {
       "english": "Ace's Frame (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000089"
     },
     "オウムのぬいぐるみ": {
@@ -1855,10 +1860,20 @@
       "source_url": "https://twistedwonderland.wiki.gg/wiki/Cater_Birthday_Campaign/Furniture",
       "wiki_id": "2010011"
     },
+    "ケイトのくつろぎスペース": {
+      "english": "Cater's Cozy Space",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Cater_Birthday_Campaign/Furniture",
+      "wiki_id": "2030011"
+    },
     "ケイトのエレキギター（クラブ）": {
       "english": "Cater's Electric Guitar (Club)",
       "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "1119611"
+    },
+    "ケイトのツム": {
+      "english": "Cater's Tsum",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Cater_Diamond/Cards/SR_Tsumsitter",
+      "wiki_id": "1118811"
     },
     "ケイトのトリックステア": {
       "english": "Cater's Trick Stairs",
@@ -2642,7 +2657,7 @@
     },
     "ジャミルのスポーツバッグ（クラブ）": {
       "english": "Jamil's Sports Bag (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000093"
     },
     "ジャミルのツム": {
@@ -2652,12 +2667,12 @@
     },
     "ジャミルのバスケットゴール（クラブ）": {
       "english": "Jamil's Basketball Hoop (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000091"
     },
     "ジャミルのフレーム（クラブ）": {
       "english": "Jamil's Frame (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000092"
     },
     "ジャミルのフレーム（ニューイヤー）": {
@@ -3054,6 +3069,11 @@
       "english": "Tsumsitter Frame (Evening)",
       "source_url": "https://twistedwonderland.wiki.gg/wiki/Ortho_Shroud/Cards/SR_Tsumsitter",
       "wiki_id": "2004008"
+    },
+    "ツムステのフレーム（夜）": {
+      "english": "Tsumsitter Frame (Night)",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Cater_Diamond/Cards/SR_Tsumsitter",
+      "wiki_id": "9300291"
     },
     "ツムステのフレーム（夜）②": {
       "english": "Tsum Frame (Night) 2",
@@ -3972,7 +3992,7 @@
     },
     "フロイドのスポーツバッグ（クラブ）": {
       "english": "Floyd's Sports Bag (Club)",
-      "source_url": "https://twistedwonderland.wiki.gg/wiki/Basketball_Club_Medal_Shop/Furniture",
+      "source_url": "https://twistedwonderland.wiki.gg/wiki/Event_Furniture",
       "wiki_id": "2000096"
     },
     "フロイドのフレーム（ニューイヤー）": {
